@@ -1,0 +1,2 @@
+set_name,p1a,p1b,p2a,p2b,p3a,p3b
+default,"Optimized Python pipelines using multiprocessing and asyncio","Instrumented code with rich logging and metrics","Containerized services with Docker and CI workflows","Improved build times by 35% via caching","Designed scalable REST APIs with FastAPI","Achieved 99.9% uptime with health checks"

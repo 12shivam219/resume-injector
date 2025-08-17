@@ -1,0 +1,8 @@
+Hello,
+
+Please find attached the enhanced resume for {candidate}. The resume has been refined to highlight the most relevant technical achievements and project-specific impact.
+
+If you have any questions or would like further versions tailored to a specific role, I'm happy to share.
+
+Best regards,
+{sender}

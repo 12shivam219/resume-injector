@@ -1,0 +1,15 @@
+email:
+  enabled: false
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587
+  use_tls: true
+  username: "your-sender@example.com"
+  password: "your-app-password"
+  subject_template: "Enhanced Resume – {candidate}"
+  body_template_path: "app/templates/email_body.txt"
+  recipients:
+    - "recipient@example.com"
+delivery:
+  attach_pdf: false
+processing:
+  parallel_workers: 4
